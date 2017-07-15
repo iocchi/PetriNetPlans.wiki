@@ -86,15 +86,19 @@ Execution rules have the following form
 ```
 
 `recoveryplan` is a sequence of actions terminating with one of the following 
-behavior that is performed after the execution of the recovery plan.
+behaviors that is performed after the execution of the recovery plan.
 
-    `skip_action` : the current action is skipped 
-    `restart_action` : the current action is restarted
-    `goal` : the plan goal is reached (plan terminates with success)
-    `fail_plan` : the plan failed (plan terminates with failure)
-    `restart_plan` : the all plan is restarted
-    `GOTO_LABEL_XYZ` : the plan continues from `LABEL_XYZ`
+`skip_action` : the current action is skipped 
 
+`restart_action` : the current action is restarted
+
+`goal` : the plan goal is reached (plan terminates with success)
+
+`fail_plan` : the plan failed (plan terminates with failure)
+
+`restart_plan` : the all plan is restarted
+
+`GOTO_LABEL_XYZ` : the plan continues from `LABEL_XYZ`
 
 
 
