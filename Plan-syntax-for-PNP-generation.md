@@ -26,11 +26,11 @@ Plans and execution rules (ER) are described in terms of `actions` and `conditio
 
     Examples
     ```
-    < phi? A; B; C ; (not phi)? D; E >
+    < phi? A; B; C : (not phi)? D; E >
     ```
     ```
     < phi? 
-        A; B; C ; 
+        A; B; C : 
       (not phi)? 
         D; E 
     >
