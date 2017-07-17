@@ -101,6 +101,21 @@ behaviors that is performed after the execution of the recovery plan.
 `GOTO_LABEL_XYZ` : the plan continues from `LABEL_XYZ`
 
 
+## Execution rules in plan file ##
+
+Execution rules can be written in the `.plan` file to be applied to a specific instance of an action
+with the following format
+
+```
+goto_A;
+goto_B; 
+goto_A; ! *if* condition *do* recoveryplan !
+goto_C;
+```
+This ER will thus be applied only to the action that is defined immediately before the ER
+(second instance of `goto_A` in this example).
+The syntax of this ER is simplified since it is not necessary to specify to which action it must be applied.
+
 
 ### Full example ###
 
