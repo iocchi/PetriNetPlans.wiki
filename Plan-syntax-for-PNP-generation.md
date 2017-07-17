@@ -101,7 +101,7 @@ behaviors that is performed after the execution of the recovery plan.
 `GOTO_LABEL_XYZ` : the plan continues from `LABEL_XYZ`
 
 
-## Execution rules in plan file ##
+### Execution rules in plan file ###
 
 Execution rules can be written in the `.plan` file to be applied to a specific instance of an action
 with the following format
