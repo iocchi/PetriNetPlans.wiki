@@ -58,6 +58,8 @@ Plans and execution rules (ER) are described in terms of `actions` and `conditio
 
     Example: `timeout_A_10` becomes true 10 seconds after action `A` is started.
 
+    Note: only the name of the action (without the parameters) must be included in the `timeout` condition.
+    For example, for `goto_kitchen` action, the condition can be `timeout_goto_60`, but not `timeout_goto_kitchen_60`.
 
 5. Actions with parameters
 
