@@ -1,4 +1,4 @@
-`pyPNP` is a Python library that allows for integration of execution of PNP in Python.
+`pyPNP` is a Python module that allows for integration of execution of PNP in Python.
 `pyPNP` is platform and middleware independent and has interfaces for both ROS and Naoqi. Thus it can be used to write high-level programs combining Python and PNP for any robot.
 
 ## Setup
