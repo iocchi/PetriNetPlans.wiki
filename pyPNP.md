@@ -44,7 +44,16 @@ while (not p.get_condition('personhere')):
 
 p.exec_action('followperson', '', interrupt='stopfollow', recovery='skip_action')
 
+p.plan_cmd('cocktail_party', 'start')
+
+while (not p.get_condition('stopplan')):
+    time.sleep(1)
+
+p.plan_cmd('cocktail_party', 'stop')
+
 p.exec_action('say', 'goodbye')
+
+p.exec_action('goto', 'exit')
 
 p.end()
 ```
