@@ -1,6 +1,6 @@
 Welcome to the PetriNetPlans wiki!
 
-Please visit http://pnp.dis.uniroma1.it for more information about this library.
+Please visit http://pnp.diag.uniroma1.it for more information about this library.
 
 Mini-guides:
 *  [Use of variables](PNP-variables)
