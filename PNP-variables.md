@@ -5,7 +5,7 @@ of each execution (init place), can get values during plan execution, and use th
 
 For example, it is possible to define a plan GoTo_@X_@Y_@Theta where the three variables @X, @Y, and @Theta are instantiated at plan execution time, before execution of the goto action.
 
-There are three ways to instantiate PNP global variables variables:
+There are several ways to instantiate PNP global variables:
 
 1) send a transition with a condition containing the variables name (e.g., `start [GoTo_@X_@Y_@Theta]`). 
 
@@ -15,7 +15,7 @@ When PNP receives an event of the form `GoTo_instance1_instance2_instance3`, it 
 
 Example: `rostopic pub /pnp/conditionEvent ...  'GoTo_instance1_instance2_instance3'`
 
-2) use the ROS service `pnp/setVariableValue` of type `PNPSetVariableValue`
+3) use the ROS service `pnp/setVariableValue` of type `PNPSetVariableValue`
 
          string variable
          string value
@@ -23,7 +23,7 @@ Example: `rostopic pub /pnp/conditionEvent ...  'GoTo_instance1_instance2_instan
 
 Example: `rossrv call pnp/setVariableValue ...`
 
-3) execute the action `setvar_<var>_<value>` in the plan
+4) execute the action `setvar_<var>_<value>` in the plan
 
 Example: `setvar_X_instance1`
 
