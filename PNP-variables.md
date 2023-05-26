@@ -11,7 +11,7 @@ There are several ways to instantiate PNP global variables:
 
 Example: use topic `/pnp/conditionEvent` of type String
 
-    rostopic pub /pnp/conditionEvent ...  'setvar_X_instance1'
+    rostopic pub /pnp/conditionEvent ...  'setvar_@X_instance1'
 
 2) use the ROS service `pnp/setVariableValue` of type `PNPSetVariableValue`
 
