@@ -7,25 +7,32 @@ For example, it is possible to define a plan GoTo_@X_@Y_@Theta where the three v
 
 There are three ways to instantiate PNP global variables variables:
 
-1) send a transition with a condition containing the variables name (e.g., "start [GoTo_@X_@Y_@Theta]"). 
-When PNP receives an event of the form GoTo_instance1_instance2_instance3, it will instatiate the variables with the instances provided (in this case X=instance1, Y=instance2, Theta=instance3). 
+1) send a transition with a condition containing the variables name (e.g., `start [GoTo_@X_@Y_@Theta]`). 
 
-2) use the ROS service pnp/setVariableValue of type PNPSetVariableValue
+When PNP receives an event of the form `GoTo_instance1_instance2_instance3`, it will instantiate the variables with the instances provided (in this case X=instance1, Y=instance2, Theta=instance3). 
+
+2) send an event to topic `/pnp/conditionEvent` of type String
+
+Example: `rostopic pub /pnp/conditionEvent ...  'GoTo_instance1_instance2_instance3'`
+
+2) use the ROS service `pnp/setVariableValue` of type `PNPSetVariableValue`
 
          string variable
          string value
          ---
 
-Example: rossrv pnp/setVariableValue 
+Example: `rossrv call pnp/setVariableValue ...`
 
-3) execute the action setvar_<var>_<value>
-Example: setvar_X_instance1
+3) execute the action `setvar_<var>_<value>` in the plan
 
-After instantiation, the global variables can be used in the plan (for example in execution nodes, such as in a node called "GoTo_@X_@Y_@Theta.exec").
+Example: `setvar_X_instance1`
+
+
+After instantiation, the global variables can be used in the plan (for example in execution nodes, such as in a node called `GoTo_@X_@Y_@Theta.exec`).
 
 To modify the values of the variables, just re-instantiate them as previously explained.
 
-ROS Service pnp/getVariableValue of type PNPGetVariableValue
+ROS Service `pnp/getVariableValue` of type `PNPGetVariableValue`
 
     string variable
     ---
