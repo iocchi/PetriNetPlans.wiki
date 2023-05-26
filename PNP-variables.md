@@ -11,7 +11,7 @@ There are several ways to instantiate PNP global variables:
 
 Example: use topic `/pnp/conditionEvent` of type String
 
-    rostopic pub /pnp/conditionEvent ...  'GoTo_instance1_instance2_instance3'
+    rostopic pub /pnp/conditionEvent ...  'setvar_X_instance1'
 
 2) use the ROS service `pnp/setVariableValue` of type `PNPSetVariableValue`
 
@@ -23,7 +23,7 @@ Example: `rossrv call pnp/setVariableValue ...`
 
 3) execute the action `setvar_<var>_<value>` in the plan
 
-Example: `setvar_X_instance1`
+Example: `setvar_@X_instance1`
 
 
 After instantiation, the global variables can be used in the plan (for example in execution nodes, such as in a node called `GoTo_@X_@Y_@Theta.exec`).
