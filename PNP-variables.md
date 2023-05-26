@@ -11,9 +11,11 @@ There are three ways to instantiate PNP global variables variables:
 When PNP receives an event of the form GoTo_instance1_instance2_instance3, it will instatiate the variables with the instances provided (in this case X=instance1, Y=instance2, Theta=instance3). 
 
 2) use the ROS service pnp/setVariableValue of type PNPSetVariableValue
-string variable
-string value
----
+
+         string variable
+         string value
+         ---
+
 Example: rossrv pnp/setVariableValue 
 
 3) execute the action setvar_<var>_<value>
@@ -24,9 +26,10 @@ After instantiation, the global variables can be used in the plan (for example i
 To modify the values of the variables, just re-instantiate them as previously explained.
 
 ROS Service pnp/getVariableValue of type PNPGetVariableValue
-string variable
----
-string answer
+
+    string variable
+    ---
+    string answer
 
 can be used to read the value of a PNP global variable
 
